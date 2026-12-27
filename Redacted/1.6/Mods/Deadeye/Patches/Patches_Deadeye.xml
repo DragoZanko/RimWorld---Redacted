@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/AbilityDef[defName="DeadeyeLvlOne"]/modExtensions</xpath>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/AbilityDef[defName="DeadeyeLvlOne"]</xpath>
+      <value>
+        <modExtensions>
+          <li Class="DragoZanko.Redacted.AbilityValueExtension">
+            <AbilityValue>1911</AbilityValue>
+          </li>
+        </modExtensions>
+      </value>
+    </nomatch>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/AbilityDef[defName="DeadeyeLvlOne"]/modExtensions</xpath>
+      <value>
+        <li Class="DragoZanko.Redacted.AbilityValueExtension">
+          <AbilityValue>1911</AbilityValue>
+        </li>
+      </value>
+    </match>
+  </Operation>
+
+</Patch>
